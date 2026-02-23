@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My dream Coffee</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ===== Hero ===== -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>ยินดีต้อนรับสู่ร้านกาแฟในฝัน</h1>
+        <p>เรียนรู้การพัฒนาเว็บไซต์อย่างมืออาชีพ</p>
+        <a href="#" class="btn">อ่านต่อ</a>
+    </div>
+</section>
+
+<!-- ===== Section 2 ===== -->
+<section class="section2">
+    <h2>เมนูแนะนำของร้าน</h2>
+    <p>
+        เมนูเครื่องดื่มยอดนิยมของร้านเรา คัดสรรวัตถุดิบคุณภาพดี 
+        ให้รสชาติกลมกล่อม หอม เข้มข้น และสดใหม่ทุกแก้ว
+    </p>
+</section>
+
+<!-- ===== Gallery ===== -->
+<section class="gallery">
+    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085" alt="">
+    <img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0" alt="">
+    <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735" alt="">
+    <img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187" alt="">
+    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93" alt="">
+    <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348" alt="">
+    <img src="https://images.unsplash.com/photo-1498804103079-a6351b050096" alt="">
+    <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31" alt="">
+</section>
+
+<!-- ===== Cards ===== -->
+<h2 class="section-title">เมนูแนะนำ</h2>
+
+<section class="cards">
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1521305916504-4a1121188589" alt="">
+        <h3>Latte</h3>
+        <p>กาแฟนมรสละมุน หอมกลิ่นเอสเพรสโซ่</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93" alt="">
+        <h3>Cappuccino</h3>
+        <p>ฟองนมนุ่ม ๆ เข้มข้นทุกคำ</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348" alt="">
+        <h3>Mocha</h3>
+        <p>ผสมผสานช็อกโกแลตกับกาแฟอย่างลงตัว</p>
+    </div>
+</section>
+
+<!-- ===== CTA ===== -->
+<div class="cta">
+    <button>สั่งซื้อเลย</button>
+</div>
+
+<!-- ===== Footer ===== -->
+<footer>
+    © 2026 Coffee House | 68079409 sakayasin judturapad
+</footer>
+
+<!-- ===== Back To Top ===== -->
+<button id="backToTop">↑</button>
+
+<!-- ===== Dark Mode Toggle ===== -->
+<button id="darkModeToggle">🌙</button>
+
+<script>
+    const backToTop = document.getElementById("backToTop");
+    const darkToggle = document.getElementById("darkModeToggle");
+
+    window.addEventListener("scroll", function () {
+        if (window.scrollY > 300) {
+            backToTop.style.display = "block";
+        } else {
+            backToTop.style.display = "none";
+        }
+    });
+
+    backToTop.addEventListener("click", function () {
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
+    });
+
+    darkToggle.addEventListener("click", function () {
+        document.body.classList.toggle("dark-mode");
+
+        if (document.body.classList.contains("dark-mode")) {
+            darkToggle.innerHTML = "☀️";
+        } else {
+            darkToggle.innerHTML = "🌙";
+        }
+    });
+</script>
+
+</body>
+</html>
